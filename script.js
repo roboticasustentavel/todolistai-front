@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:3000/tasks";
+const API_URL = "todolistai-back-production.up.railway.app";
 
 // =========================
 // CARREGAR TAREFAS
