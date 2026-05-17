@@ -1,4 +1,4 @@
-const API_URL = "todolistai-back-production.up.railway.app";
+const API_URL = "https://todolistai-back-production.up.railway.app/tasks";
 
 // =========================
 // CARREGAR TAREFAS
